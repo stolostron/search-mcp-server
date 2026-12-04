@@ -150,7 +150,7 @@ check: fmt vet lint test
 install-tools:
 	@command -v golangci-lint >/dev/null 2>&1 || { \
 		echo "Installing golangci-lint..."; \
-		curl -sSfL https://golangci-lint.run/install.sh | sh -s -- -b "${GOPATH}/bin" v2.15.0
+		curl -sSfL https://golangci-lint.run/install.sh | sh -s -- -b "${GOPATH}/bin" v2.15.0; \
 	}
 	@command -v gosec >/dev/null 2>&1 || go install github.com/securego/gosec/v2/cmd/gosec@latest
 
