@@ -27,7 +27,7 @@ test-integration:
 .PHONY: lint
 lint: ## Run lint and gosec tool.
 	@command -v golangci-lint >/dev/null 2>&1 || \
-		curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b "$(GOPATH)/bin" v2.9.0
+		curl -sSfL https://golangci-lint.run/install.sh | sh -s -- -b "${GOPATH}/bin" v2.15.0
 	CGO_ENABLED=1 GOGC=25 golangci-lint run --timeout=3m
 	@command -v gosec >/dev/null 2>&1 || go install github.com/securego/gosec/v2/cmd/gosec@latest
 	gosec ./...
@@ -150,7 +150,7 @@ check: fmt vet lint test
 install-tools:
 	@command -v golangci-lint >/dev/null 2>&1 || { \
 		echo "Installing golangci-lint..."; \
-		curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b "$(GOPATH)/bin" v2.4.0; \
+		curl -sSfL https://golangci-lint.run/install.sh | sh -s -- -b "${GOPATH}/bin" v2.15.0; \
 	}
 	@command -v gosec >/dev/null 2>&1 || go install github.com/securego/gosec/v2/cmd/gosec@latest
 
