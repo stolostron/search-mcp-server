@@ -7,7 +7,7 @@ require (
 	github.com/mark3labs/mcp-go v1.7.0
 	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
-	github.com/stolostron/cluster-lifecycle-api v0.0.0-20261130214457-be86a8b21705
+	github.com/stolostron/cluster-lifecycle-api v0.0.0-20261208160927-c82878bdd132
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
