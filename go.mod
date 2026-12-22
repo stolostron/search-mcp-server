@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/mark3labs/mcp-go v1.9.0
+	github.com/mark3labs/mcp-go v1.10.0
 	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.44.0
 	github.com/stolostron/cluster-lifecycle-api v0.0.0-20261208160927-c82878bdd132
